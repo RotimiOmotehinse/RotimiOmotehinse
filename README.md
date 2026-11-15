@@ -62,18 +62,7 @@ A sales analytics portfolio project focused on evaluating the business performan
 **1. Sales Performance Dashboard**
 
 
-![Sales Performance Dashboard](Sales%20Performance%20Dashboard%201.png)
-
-**2. Profitability & Discount Dashboard**
-
-
-![Profitability & Discount Analysis Dashboard](Profitability%20%26%20Discount.png)
-
-**3. Customer & Product Insights Dashboard**
-
-
-![Customer & Product Insights Dashboard](Customer%20and%20Product%20Insights%201.png)
-
+![Nova Sales LTD – Sales Performance, Profitability & Customer Insights](Sales%20Performance%20Dashboard%201.png)
 
 **Tools:** Microsoft Excel | Power BI
 
