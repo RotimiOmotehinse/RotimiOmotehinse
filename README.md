@@ -59,7 +59,7 @@ A sales analytics portfolio project focused on evaluating the business performan
 
   **Project Dashboards**
 
-** Nova Sales LTD – Sales Performance, Profitability & Customer Insights**
+**Nova Sales LTD – Sales Performance, Profitability & Customer Insights**
 
 
 ![Nova Sales LTD – Sales Performance, Profitability & Customer Insights](Sales%20Performance%20Dashboard%201.png)
