@@ -83,6 +83,10 @@ A data cleaning and preparation project focused on identifying, investigating, a
 
 **Tools:** Microsoft Excel | Power Query
 
+
+![Cleaned Employee Dataset](https://github.com/user-attachments/assets/6680ef40-9ceb-4bd0-bd8e-0b1a094b4ef0)
+
+
 [View Project Repository](https://github.com/RotimiOmotehinse/HR-Data-Cleaning-Preparation)
 
 
