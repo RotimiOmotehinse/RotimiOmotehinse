@@ -83,7 +83,7 @@ A data cleaning and preparation project focused on identifying, investigating, a
 
 **Tools:** Microsoft Excel | Power Query
 
-![View Project Repository]((https://github.com/user-attachments/assets/6680ef40-9ceb-4bd0-bd8e-0b1a094b4ef0)
+[View Project Repository]((https://github.com/user-attachments/assets/6680ef40-9ceb-4bd0-bd8e-0b1a094b4ef0)
 
 
 *More data analytics projects will be added as I continue learning and building my portfolio.*
