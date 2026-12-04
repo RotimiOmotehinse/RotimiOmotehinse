@@ -69,6 +69,7 @@ A sales analytics portfolio project focused on evaluating the business performan
 🔗 [View Project Repository](https://github.com/RotimiOmotehinse/data-analytics-portfolio)
 
 
+
 ### 2. HR Data Cleaning & Preparation
 
 A data cleaning and preparation project focused on identifying, investigating, and resolving data quality issues in a messy HR employee dataset using Microsoft Excel and Power Query.
