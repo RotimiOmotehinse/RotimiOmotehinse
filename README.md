@@ -66,7 +66,7 @@ A sales analytics portfolio project focused on evaluating the business performan
 
 **Tools:** Microsoft Excel | Power BI
 
-🔗 [Explore Project on GitHub](https://github.com/RotimiOmotehinse/data-analytics-portfolio)
+🔗 [View Project Repository](https://github.com/RotimiOmotehinse/data-analytics-portfolio)
 
 
 ### 2. HR Data Cleaning & Preparation
